@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "name":"asc-layout-patch",
+  "scripts": {
+    "test":"node ./test/main.js"
+  },
+  "dependencies":{
+    "assemblyscript": "^0.27.37"
+  }
+}
